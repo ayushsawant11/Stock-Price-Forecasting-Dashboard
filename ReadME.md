@@ -65,7 +65,7 @@ stock-forecast-app/
 ```bash
 git clone https://github.com/ayushsawant11/Stock-Price-Forecasting-Dashboard.git
 cd stock-forecast-app
-
+```
 ### 2. Create Vertual Environmentpython 
 python -m venv venv
 venv\Scripts\activate   # For Windows
@@ -92,7 +92,7 @@ streamlit run app.py
 ---
 
 ## Live Demo
-
+https://stock-price-forecasting-dashboard-ayush.streamlit.app/
 
 
 ## Example Stock Symbols
