@@ -104,7 +104,6 @@ https://stock-price-forecasting-dashboard-ayush.streamlit.app/
 | Infosys       | INFY.NS      |
 | Reliance      | RELIANCE.NS  |
 | SBI           | SBIN.NS      |
-| HDFC Bank     | HDFCBANK.NS  |
 
 ---
 
